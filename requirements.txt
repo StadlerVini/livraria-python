@@ -1,0 +1,28 @@
+# Requisitos do Sistema de Gerenciamento de Livraria
+
+## Bibliotecas Necessárias
+
+Este projeto utiliza APENAS bibliotecas padrão do Python 3.6+
+
+### Bibliotecas utilizadas:
+- sqlite3 (banco de dados)
+- csv (manipulação de CSV)
+- os (operações do sistema)
+- pathlib (manipulação de caminhos)
+- datetime (data e hora)
+- shutil (operações de arquivos)
+- typing (type hints)
+
+## Instalação
+
+Não é necessário instalar pacotes adicionais!
+Se você tem Python 3.6+, já tem tudo que precisa.
+
+## Verificação
+
+Para verificar sua versão do Python:
+```bash
+python --version
+```
+
+Deve retornar Python 3.6 ou superior.
